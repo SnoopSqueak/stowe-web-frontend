@@ -11,7 +11,7 @@ function App() {
   return (
     <BrowserRouter>
       <NavBar />
-      <div className="mx-5">
+      <div className="flex flex-col grow">
         <Routes>
           <Route path="/" element={<Home/>} />
           <Route path="/about" element={<About/>} />

@@ -6,10 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
   server: {
-    port: process.env.PORT,
-    cors: {
-      url: process.env.BACKEND_HOST
-    }
+    port: process.env.PORT
   },
   plugins: [
     react(),
